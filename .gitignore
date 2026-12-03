@@ -1,0 +1,40 @@
+# ---- Recorded data: never commit (real MAC addresses and GPS tracks) ----
+data/
+*.csv
+!firmware/partitions.csv
+*.geojson
+*.gpx
+*.kml
+*.db
+*.sqlite
+
+# ---- ESP-IDF firmware ----
+firmware/build/
+firmware/managed_components/
+firmware/dependencies.lock
+firmware/sdkconfig.old
+
+# ---- Android ----
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+results/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
